@@ -1,0 +1,20 @@
+## Persona Combination
+
+**What worked, what conflicted, how Test C compares (3 sentences):**
+
+Test C successfully combined the HR poster structure with the journalist's clearer, more candidate-focused details. The main conflict was balancing a polished, complete format against concise, must-have-only requirements and concise optional sections. Overall, Test C is more complete and polished than Test A, while it adopts more of Test B's practical, applicant-friendly tone.
+
+**Which instruction the AI prioritized in Test C (1 sentence):**
+
+The AI prioritized the combined-instruction requirement to produce a professional job post while preserving the clearest and most useful elements from both personas.
+
+
+## Instruction Hierarchy
+
+**What changed and why hierarchy matters (2 sentences):**
+
+The revised version shortened and tightened the opening hook to foreground account renewals and the CRM pipeline, while consolidating the role details and requirements. The hierarchy matters because it ensures constraints on length and application instructions are honored before stylistic or descriptive preferences.
+
+**Which instruction takes priority in a job posting, and why (1 sentence):**
+
+The 5-line limit takes priority because it is an explicit formatting constraint, and the instruction hierarchy also guarantees that the application method is preserved when space is limited.
